@@ -1,0 +1,11 @@
+name: Hallo
+on:
+  workflow_dispatch:
+jobs:
+  groet:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Zeg hallo
+        run: echo "Hallo Jitse, ik draai op een computer van GitHub"
+      - name: Hoe laat is het hier?
+        run: date
