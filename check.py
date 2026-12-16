@@ -9,7 +9,7 @@ URL = os.environ.get("PAGE_URL") or (
     "#/buyTickets/selectTickets?lang=en"
 )
 TICKET = "Last man standing"
-UITVERKOCHT = ["sold out", "uitverkocht"]
+UITVERKOCHT = ["test"]
 
 
 def lees_status():
