@@ -1,0 +1,16 @@
+name: Testmelding
+on:
+  workflow_dispatch:
+jobs:
+  stuur:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Stuur melding
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          curl --fail \
+            -H "Title: Testmelding" \
+            -H "Click: https://www.trail-events.eu/Dutch-Backyard-Ultra-Zeewolde-16-10-2027" \
+            -d "Hallo vanaf GitHub! Tik om de eventpagina te openen." \
+            "https://ntfy.sh/$NTFY_TOPIC"
