@@ -1,8 +1,5 @@
 name: Ticketcheck
 on:
-  schedule:
-    - cron: "3-59/10 7-22 * * *"
-      timezone: "Europe/Amsterdam"
   workflow_dispatch:
 jobs:
   check:
